@@ -1,0 +1,18 @@
+## Xcode Build Artifacts
+DerivedData/
+build/
+
+## Swift Package Manager
+.swiftpm/Package.resolved
+
+## Xcode Workspace
+*.xcuserdatad/
+*.xcuserdata/
+*.xcworkspace/
+xcschememanagement.plist
+
+## MacOS
+.DS_Store
+
+## Environment
+.env
