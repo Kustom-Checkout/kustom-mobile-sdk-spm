@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "KustomMobileSDK",
-            url: "https://x.kustomcdn.co/mobile-sdk/ios/v1.0.4/KustomMobileSDK.xcframework.zip",
-            checksum: "61e3d6d3a637723aecb116e54d1b8fcdeab6dd6eb04436d73135d41cbdc82703"
+            url: "https://x.kustomcdn.co/mobile-sdk/ios/v1.0.5/KustomMobileSDK.xcframework.zip",
+            checksum: "e774ebbf17860b51ebb5f786f9df7dc41bc48a16c5312b3772a78c1018ef07df"
         ),
         .binaryTarget(
             name: "KlarnaCore",
